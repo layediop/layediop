@@ -1,14 +1,18 @@
 # Bonjour, je suis Abdoulaye DIOP 👋
 
-**Data Analyst | BI Analyst**, diplômé d'un Mastère Data Engineering & IA (Efrei Paris).
-4 ans d'expérience en alternance chez **Stellantis** (supply chain) et **Energy Pool** (énergie).
+**Data Analyst | BI Analyst**, diplômé d'un Mastère Data Engineering & IA (Efrei Paris). 4 ans d'expérience en alternance chez **Stellantis** (supply chain) et **Energy Pool** (énergie).
+
+Mon point fort : **rendre les données fiables et exploitables**. Je nettoie, contrôle et structure les données issues de sources multiples, puis je les transforme en tableaux de bord et en modèles utiles aux équipes métier.
 
 📍 Paris, mobile France entière · 🟢 Disponible immédiatement pour un CDI
 
 ## 🛠️ Compétences
-- **BI :** Power BI (DAX, Power Query, modèle en étoile, RLS), Amazon QuickSight
+
+- **Qualité des données :** nettoyage, contrôle de cohérence, détection d'anomalies, documentation
+- **Structuration :** modélisation de bases SQL, modèle en étoile, architecture médaillon (bronze, silver, gold)
+- **BI :** Power BI (DAX, Power Query, RLS), Amazon QuickSight
 - **Données :** SQL avancé, Snowflake, Amazon Athena, Databricks (PySpark, Delta Lake)
-- **Python :** Pandas, Streamlit, pipelines ETL, automatisation
+- **Python :** Pandas, scikit-learn, Streamlit, pipelines ETL, tests automatisés (CI/CD)
 
 ## 📂 Projets phares
 | Projet | Description | Outils |
